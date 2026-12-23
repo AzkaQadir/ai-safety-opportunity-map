@@ -15,8 +15,8 @@
     },
     "fit": {
       "Strong": 8,
-      "Possible": 10,
-      "Low": 6
+      "Possible": 11,
+      "Low": 5
     }
   },
   "opportunities": [
@@ -194,23 +194,23 @@
       "organisation": "Institute for Law & AI (LawAI)",
       "category": "Fellowship (research)",
       "main_focus": "Law and AI governance research (e.g., law-following AI, automated governance)",
-      "intended_applicant": "Law, policy and interdisciplinary researchers",
-      "eligibility": "Official page (via search excerpt): most successful applicants have deep understanding of law/policy of the US, EU or UK; others considered only in exceptional cases. No AI-specific experience required.",
+      "intended_applicant": "Law students (incl. final-year undergraduate law), graduate/PhD law students, postdocs, legal academics, professionals transitioning into AI law/policy; exceptional candidates from CS, policy, economics, history, philosophy, psychology",
+      "eligibility": "\"Most successful applicants will have a strong legal background\" and \"a deep demonstrated understanding of the law and public policy of at least one of\" the US, EU or UK; others considered \"only in exceptional cases\". No prior AI research required. Must commit full-time 14 Jun – 20 Aug and attend the DC Convening Week (21–25 Jun).",
       "pakistan_eligibility": "Unclear",
-      "pakistan_evidence": "No country restriction found, but a strong preference for US/EU/UK legal expertise. Remote eligibility by country: Needs confirmation.",
-      "remote_location": "Remote-first, with options in Cambridge (UK) and Washington DC (aggregator listing; Needs confirmation)",
-      "funding": "Stipend included (aggregator). Amount: Needs confirmation.",
-      "time_commitment": "Full-time, ~10 weeks (14 Jun – 20 Aug 2027, per secondary sources)",
-      "deadline_status": "Apply by 29 Jan 2027, 11:59 pm ET.",
+      "pakistan_evidence": "No country restriction stated and the fellowship is remote-first. But attending the Washington DC Convening Week is required, so a US visa is needed: LawAI will \"make every reasonable effort to support visa sponsorship\", but this \"depends on the candidate and their location\". Weekly subsidy is stated only for US- and EU/UK-based fellows; the rate for Pakistan-based fellows is Not stated.",
+      "remote_location": "Remote-first; required Convening Week in Washington DC (21–25 Jun); optional in-person at Cambridge (UK) or Washington DC",
+      "funding": "Weekly subsidy based on location: $1,800/week (US-based), £1,000/week (EU/UK-based); other locations Not stated. DC Convening Week and 2027 Workshop on Law-Following AI (Cambridge, UK) travel, accommodation and meals covered.",
+      "time_commitment": "Full-time, 10 weeks (14 Jun – 20 Aug 2027)",
+      "deadline_status": "Apply by 29 Jan 2027, 11:59 pm ET. Decisions by end of March.",
       "deadline_date": "2027-01-29",
       "status": "Open",
       "application_link": "https://law-ai.org/srf-lf/",
       "information_source": "https://law-ai.org/srf-lf/",
       "date_checked": "2026-12-23",
-      "fit_level": "Low",
-      "fit_explanation": "Paid and partly remote, but for most Pakistan-based applicants the US/EU/UK legal-expertise expectation is a major barrier.",
-      "next_action": "Monitor",
-      "notes": "The official page blocked automated checks (HTTP 403). The deadline and eligibility came from a search excerpt of the official page. Verify by hand before relying on this entry."
+      "fit_level": "Possible",
+      "fit_explanation": "Paid, remote-first and open to final-year law undergraduates. A realistic option for Pakistan-based law students with US, UK or EU law training (e.g., a University of London LLB); low fit otherwise. The DC week requires a US visa.",
+      "next_action": "Apply",
+      "notes": "Official page blocks automated access (HTTP 403); verified manually in a browser on 2026-12-23. Ask programs@law-ai.org about the subsidy rate for fellows based outside the US/EU/UK. Separate LawAI tracks exist: Summer Fellowship (US) and Summer Research Fellowship (EU Law)."
     },
     {
       "id": "ea-transformative-ai-fund",

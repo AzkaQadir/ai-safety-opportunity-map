@@ -53,7 +53,7 @@ Closed programmes stay in the directory, marked **Closed · monitor**, so you ca
 
 1. Opportunities are found through organisation websites and aggregators. Aggregators are used only to find leads, never as the source for a claim.
 2. Eligibility, location, funding and deadlines are confirmed on the **official programme page or application posting** wherever it is accessible, and that page is linked in each entry.
-3. Missing details are marked **"Not stated"**. Claims seen only in secondary sources are marked **"Needs confirmation"**. This applies, for example, to the LawAI entry, whose official page blocked automated access.
+3. Missing details are marked **"Not stated"**. Claims seen only in secondary sources are marked **"Needs confirmation"**. Pages that block automated access (such as LawAI) are checked manually in a browser.
 4. Pakistan eligibility is judged from explicit country, work-authorisation and visa statements, never from the word "remote" alone.
 5. Every entry records the date it was checked. An automated checker flags broken links, passed deadlines and entries older than 30 days.
 6. Before the directory is shared, the deadlines and eligibility of the main open opportunities are rechecked by hand. Each review is recorded in the [maintenance log](docs/maintenance-log.md).

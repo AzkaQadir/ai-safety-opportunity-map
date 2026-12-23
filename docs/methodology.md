@@ -19,7 +19,7 @@
 - Missing details are written as **"Not stated"**. Claims seen only in secondary sources are marked **"Needs confirmation"**.
 - **Pakistan eligibility** was judged from explicit country, work-authorisation and visa statements, never from the word "remote" alone.
 - Each entry records the **date checked**. Deadlines were compared against that date. Closed programmes are kept separate from open ones and labelled **Closed / Monitor**.
-- Where an official page blocked automated access (LawAI), the entry says so and is marked for manual verification.
+- Where an official page blocks automated access (LawAI), it is verified manually in a browser and this is noted in the entry.
 - Redirects were followed and recorded (e.g., lasrlabs.org → arcadiaimpact.org/lasr; the Long-Term Future Fund closed and was replaced by the Transformative AI Fund).
 
 ## How fit was assessed
