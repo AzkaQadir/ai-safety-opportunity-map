@@ -3,7 +3,9 @@
 **A verified directory of AI safety, alignment and AI governance opportunities for students and early-career researchers, checking which ones applicants based in Pakistan can actually take part in.**
 
 🌐 **Live site:** https://azkaqadir.github.io/ai-safety-opportunity-map/
-📅 **Last reviewed:** 23 December 2026 · **24 opportunities** · every entry checked against its official source
+📅 **Last reviewed:** 23 December 2026 · **24 opportunities**
+
+Entries are checked against official sources wherever accessible. Any details that could not be independently confirmed are explicitly marked for further verification.
 
 ---
 
@@ -50,10 +52,11 @@ Closed programmes stay in the directory, marked **Closed · monitor**, so you ca
 ## How entries are verified
 
 1. Opportunities are found through organisation websites and aggregators. Aggregators are used only to find leads, never as the source for a claim.
-2. Eligibility, location, funding and deadlines are confirmed on the **official programme page or application posting**, which is linked in each entry.
-3. Missing details are marked **"Not stated"**. Claims seen only in secondary sources are marked **"Needs confirmation"**.
+2. Eligibility, location, funding and deadlines are confirmed on the **official programme page or application posting** wherever it is accessible, and that page is linked in each entry.
+3. Missing details are marked **"Not stated"**. Claims seen only in secondary sources are marked **"Needs confirmation"**. This applies, for example, to the LawAI entry, whose official page blocked automated access.
 4. Pakistan eligibility is judged from explicit country, work-authorisation and visa statements, never from the word "remote" alone.
 5. Every entry records the date it was checked. An automated checker flags broken links, passed deadlines and entries older than 30 days.
+6. Before the directory is shared, the deadlines and eligibility of the main open opportunities are rechecked by hand. Each review is recorded in the [maintenance log](docs/maintenance-log.md).
 
 The full approach is in [docs/methodology.md](docs/methodology.md).
 
@@ -68,6 +71,7 @@ docs/
   how-to-use.md         Reading the labels, matching guide by applicant profile, eligibility traps
   methodology.md        How opportunities were found, verified and assessed
   project-summary.md    Scope, numbers and findings
+  maintenance-log.md    Record of each review: checker results and manual rechecks
 scripts/
   build_site.py         Validates the CSV and builds the website
   check_links.py        Checks links, deadlines and stale entries
@@ -87,6 +91,8 @@ python scripts/build_site.py
 # Check links, upcoming or passed deadlines, and stale entries
 python scripts/check_links.py
 ```
+
+After each check, add an entry to [docs/maintenance-log.md](docs/maintenance-log.md) recording what was flagged and what changed.
 
 Open `site/index.html` in any browser to view the directory offline.
 

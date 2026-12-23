@@ -30,6 +30,8 @@ Fit labels (Strong / Possible / Low) combine three factors: (1) whether the targ
 
 - `scripts/check_links.py` checks every link and flags deadlines that have passed or fall within 14 days. Run it before sharing.
 - Re-verify each entry at least every 30 days, and every time-sensitive entry right before publishing.
+- Before sharing the directory, recheck the deadlines and eligibility of the main open opportunities by hand on their official pages.
+- Record every review in `docs/maintenance-log.md`: the date, checker results, manual rechecks and resulting changes.
 - When a programme closes, change its status to **Closed** and set Next action to **Monitor**, rather than deleting it, until it is clearly discontinued.
 
 ## Limitations
