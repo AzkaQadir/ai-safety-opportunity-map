@@ -11,7 +11,7 @@ Information about AI safety programmes is scattered across many sites. It rarely
 - **24 entries** verified against official sources.
 - **11 open or rolling**, **13 closed** and tracked for their next round.
 - Pakistan eligibility: **13 Open**, **9 Unclear**, **1 Restricted**, **1 Not eligible** (see the directory for details).
-- Fit: **8 Strong**, **10 Possible**, **6 Low**.
+- Fit: **8 Strong**, **11 Possible**, **5 Low**.
 
 (These counts are recomputed automatically by `scripts/build_site.py`; see the generated site.)
 
