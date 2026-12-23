@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Safety Opportunity Map</title>
+<meta name="description" content="An evidence-based directory of AI safety and governance opportunities for early-career people, with Pakistan eligibility notes.">
+<style>
+:root{
+  --bg:#f7f6f2; --surface:#ffffff; --ink:#1d1f23; --muted:#5d6370; --line:#e3e1da;
+  --accent:#2f5d50; --accent-ink:#ffffff; --accent-soft:#e3eee9;
+  --ok:#1f6b45; --ok-bg:#e2f2e8; --warn:#8a5a00; --warn-bg:#fbf0d6;
+  --bad:#9b2c2c; --bad-bg:#fbe5e3; --neutral-bg:#eceae4;
+  --radius:10px; --shadow:0 1px 2px rgba(0,0,0,.04),0 2px 8px rgba(0,0,0,.04);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#15171a; --surface:#1d2024; --ink:#e8e6e1; --muted:#a2a7b0; --line:#2e3238;
+    --accent:#7fc0a8; --accent-ink:#0f1a16; --accent-soft:#1f2f29;
+    --ok:#7fd1a1; --ok-bg:#183326; --warn:#f0c46b; --warn-bg:#352a12;
+    --bad:#f19a92; --bad-bg:#3a1d1b; --neutral-bg:#2a2d32; --shadow:none;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15171a; --surface:#1d2024; --ink:#e8e6e1; --muted:#a2a7b0; --line:#2e3238;
+  --accent:#7fc0a8; --accent-ink:#0f1a16; --accent-soft:#1f2f29;
+  --ok:#7fd1a1; --ok-bg:#183326; --warn:#f0c46b; --warn-bg:#352a12;
+  --bad:#f19a92; --bad-bg:#3a1d1b; --neutral-bg:#2a2d32; --shadow:none;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+header{padding-block:36px 8px}
+h1{font-size:clamp(1.6rem,3vw,2.2rem);margin:0 0 6px;letter-spacing:-.01em}
+.lede{color:var(--muted);max-width:62ch;margin:0}
+.meta{margin-top:10px;font-size:.85rem;color:var(--muted)}
+.disclaimer{margin-top:14px;font-size:.85rem;background:var(--neutral-bg);border-radius:var(--radius);padding:10px 14px;max-width:78ch}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:20px}
+nav .wrap{display:flex;gap:4px;overflow-x:auto}
+nav button{background:none;border:0;border-bottom:2px solid transparent;padding:12px 12px;font:inherit;color:var(--muted);cursor:pointer;white-space:nowrap}
+nav button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+main{padding-block:20px 60px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;min-width:120px;flex:1}
+.stat b{display:block;font-size:1.4rem;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:.82rem}
+.filters{display:grid;grid-template-columns:2fr repeat(4,1fr);gap:10px;margin-bottom:12px}
+@media (max-width:820px){.filters{grid-template-columns:1fr 1fr}.filters .search{grid-column:1/-1}}
+.filters label{display:flex;flex-direction:column;font-size:.78rem;color:var(--muted);gap:4px}
+input,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%}
+input:focus,select:focus,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.toggles{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:16px;font-size:.88rem;color:var(--muted)}
+.toggles label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.toggles input{width:auto}
+.count{margin-left:auto}
+.grid{display:grid;gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.card.closed{opacity:.92}
+.card h3{margin:0;font-size:1.05rem}
+.org{color:var(--muted);font-size:.88rem;margin:2px 0 10px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.badge{font-size:.75rem;padding:3px 8px;border-radius:999px;background:var(--neutral-bg);color:var(--ink);white-space:nowrap}
+.b-ok{background:var(--ok-bg);color:var(--ok)} .b-warn{background:var(--warn-bg);color:var(--warn)} .b-bad{background:var(--bad-bg);color:var(--bad)}
+.b-accent{background:var(--accent-soft);color:var(--accent)}
+.answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 18px;margin:0}
+.answers div{min-width:0}
+.answers dt{font-size:.74rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.answers dd{margin:2px 0 0;overflow-wrap:anywhere}
+.fit{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:.92rem}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-size:.88rem}
+details dl{margin:10px 0 0;display:grid;grid-template-columns:170px 1fr;gap:6px 14px;font-size:.88rem}
+@media (max-width:600px){details dl{grid-template-columns:1fr}details dt{margin-top:6px}}
+details dt{color:var(--muted)} details dd{margin:0;overflow-wrap:anywhere}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{display:inline-block;text-decoration:none;padding:7px 12px;border-radius:8px;font-size:.88rem;border:1px solid var(--line);color:var(--ink)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.deadline-soon{color:var(--warn);font-weight:600} .deadline-past{color:var(--bad);font-weight:600}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+.prose{max-width:76ch}
+.prose h2{margin-top:0} .prose h3{margin-top:1.6em}
+.tablewrap{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:.9rem;background:var(--surface)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--neutral-bg)}
+a{color:var(--accent)}
+code{background:var(--neutral-bg);padding:1px 5px;border-radius:4px;font-size:.88em}
+footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--muted);font-size:.82rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>AI Safety Opportunity Map</h1>
+  <p class="lede">Verified AI safety and governance opportunities for students and early-career researchers. Each entry says who can apply, whether someone based in Pakistan can take part, whether it's funded, and what to do next.</p>
+  <div class="meta">Last reviewed: <strong>{{LAST_REVIEW}}</strong> · Every entry is checked against its official source</div>
+  <div class="disclaimer">Independent prototype. Not affiliated with, or endorsed by, any listed organisation. No referrals or introductions are offered. Always confirm the details on the official page before applying.</div>
+</header>
+
+<nav aria-label="Sections"><div class="wrap" role="tablist">
+  <button role="tab" aria-selected="true" data-tab="directory">Directory</button>
+  <button role="tab" aria-selected="false" data-tab="guide">How to use</button>
+  <button role="tab" aria-selected="false" data-tab="methodology">Methodology</button>
+  <button role="tab" aria-selected="false" data-tab="summary">About</button>
+</div></nav>
+
+<main class="wrap">
+  <section id="tab-directory">
+    <div class="stats" id="stats"></div>
+    <div class="filters">
+      <label class="search">Search<input id="q" type="search" placeholder="e.g. governance, remote, interpretability"></label>
+      <label>Status<select id="f-status"><option value="active">Open &amp; rolling</option><option value="Closed">Closed (monitor)</option><option value="">All</option></select></label>
+      <label>Pakistan eligibility<select id="f-pk"><option value="">Any</option><option>Open</option><option>Unclear</option><option>Restricted</option><option>Not eligible</option></select></label>
+      <label>Fit<select id="f-fit"><option value="">Any</option><option>Strong</option><option>Possible</option><option>Low</option></select></label>
+      <label>Type<select id="f-type"><option value="">Any</option></select></label>
+    </div>
+    <div class="toggles">
+      <label><input type="checkbox" id="f-remote"> Remote / online only</label>
+      <label><input type="checkbox" id="f-paid"> Paid or expenses covered</label>
+      <label><input type="checkbox" id="f-low" checked> Include low-fit entries</label>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="grid" id="list"></div>
+  </section>
+  <section id="tab-guide" class="prose" hidden>{{GUIDE}}</section>
+  <section id="tab-methodology" class="prose" hidden>{{METHODOLOGY}}</section>
+  <section id="tab-summary" class="prose" hidden>{{SUMMARY}}</section>
+</main>
+
+<footer class="wrap">AI Safety Opportunity Map · independent research prototype · data in <code>data/opportunities.csv</code></footer>
+
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+(function(){
+  const rows = JSON.parse(document.getElementById('data').textContent);
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const today = new Date(); today.setHours(0,0,0,0);
+  const typeOf = r => r.category.split(' (')[0].split(' / ')[0];
+
+  // tabs
+  document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('nav button').forEach(x => x.setAttribute('aria-selected', x === b));
+    document.querySelectorAll('main > section').forEach(s => s.hidden = s.id !== 'tab-' + b.dataset.tab);
+    try { history.replaceState(null, '', '#' + b.dataset.tab); } catch(e) {}
+  }));
+  const initial = location.hash.slice(1);
+  const initBtn = document.querySelector(`nav button[data-tab="${initial}"]`);
+  if (initBtn) initBtn.click();
+
+  // type filter options
+  [...new Set(rows.map(typeOf))].sort().forEach(t => $('f-type').insertAdjacentHTML('beforeend', `<option>${esc(t)}</option>`));
+
+  // stats
+  const n = f => rows.filter(f).length;
+  $('stats').innerHTML = [
+    [rows.length, 'verified entries'],
+    [n(r => r.status !== 'Closed'), 'open or rolling'],
+    [n(r => r.pakistan_eligibility === 'Open'), 'open to Pakistan-based applicants'],
+    [n(r => r.fit_level === 'Strong'), 'strong fit'],
+  ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
+
+  const pkClass = {'Open':'b-ok','Unclear':'b-warn','Restricted':'b-bad','Not eligible':'b-bad'};
+  const fitClass = {'Strong':'b-ok','Possible':'b-warn','Low':'b-bad'};
+  const statusClass = {'Open':'b-accent','Rolling':'b-accent','Closed':''};
+
+  function deadlineInfo(r){
+    if (!r.deadline_date) return '';
+    const d = new Date(r.deadline_date + 'T00:00:00');
+    const days = Math.round((d - today) / 864e5);
+    if (days < 0) return ` <span class="deadline-past">(deadline passed: recheck)</span>`;
+    if (days === 0) return ` <span class="deadline-soon">(closes today)</span>`;
+    if (days <= 14) return ` <span class="deadline-soon">(${days} day${days===1?'':'s'} left)</span>`;
+    return ` <span>(${days} days left)</span>`;
+  }
+  const isRemote = r => /remote|online|virtual|n\/a \(grant\)/i.test(r.remote_location) && !/^in person/i.test(r.remote_location);
+  const isPaid = r => /\$|£|€|stipend included|salary|covered|grant/i.test(r.funding) && !/^unpaid|no fellow stipend|not stated\.?$/i.test(r.funding.trim()) ;
+
+  const DETAILS = [
+    ['Main focus','main_focus'],['Intended applicant','intended_applicant'],['Eligibility','eligibility'],
+    ['Pakistan evidence','pakistan_evidence'],['Time commitment','time_commitment'],['Notes','notes'],
+    ['Information source','information_source'],['Date checked','date_checked'],
+  ];
+  const link = u => /^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>` : esc(u);
+
+  function card(r){
+    return `<article class="card ${r.status==='Closed'?'closed':''}">
+      <h3>${esc(r.opportunity_name)}</h3>
+      <div class="org">${esc(r.organisation)} · ${esc(r.category)}</div>
+      <div class="badges">
+        <span class="badge ${statusClass[r.status]}">${esc(r.status === 'Closed' ? 'Closed · monitor' : r.status)}</span>
+        <span class="badge ${pkClass[r.pakistan_eligibility]}">Pakistan: ${esc(r.pakistan_eligibility)}</span>
+        <span class="badge ${fitClass[r.fit_level]}">${esc(r.fit_level)} fit</span>
+        <span class="badge">Next: ${esc(r.next_action)}</span>
+      </div>
+      <dl class="answers">
+        <div><dt>Deadline / status</dt><dd>${esc(r.deadline_status)}${deadlineInfo(r)}</dd></div>
+        <div><dt>Where</dt><dd>${esc(r.remote_location)}</dd></div>
+        <div><dt>Funding</dt><dd>${esc(r.funding)}</dd></div>
+        <div><dt>Who it's for</dt><dd>${esc(r.intended_applicant)}</dd></div>
+      </dl>
+      <div class="fit"><strong>Why this fit:</strong> ${esc(r.fit_explanation)}</div>
+      <details><summary>Eligibility details, evidence and source</summary><dl>
+        ${DETAILS.filter(([,k]) => r[k]).map(([l,k]) => `<dt>${l}</dt><dd>${k==='information_source'?link(r[k]):esc(r[k])}</dd>`).join('')}
+      </dl></details>
+      <div class="actions">
+        <a class="btn primary" href="${esc(r.application_link)}" target="_blank" rel="noopener">${r.status==='Closed'?'Get notified / details':'Application page'}</a>
+        <a class="btn" href="${esc(r.information_source)}" target="_blank" rel="noopener">Official source</a>
+      </div>
+    </article>`;
+  }
+
+  function render(){
+    const q = $('q').value.trim().toLowerCase();
+    const st = $('f-status').value, pk = $('f-pk').value, fit = $('f-fit').value, type = $('f-type').value;
+    const remote = $('f-remote').checked, paid = $('f-paid').checked, low = $('f-low').checked;
+    const list = rows.filter(r =>
+      (!st || (st === 'active' ? r.status !== 'Closed' : r.status === st)) &&
+      (!pk || r.pakistan_eligibility === pk) && (!fit || r.fit_level === fit) &&
+      (!type || typeOf(r) === type) && (!remote || isRemote(r)) && (!paid || isPaid(r)) &&
+      (low || r.fit_level !== 'Low' || fit === 'Low') &&
+      (!q || Object.values(r).join(' ').toLowerCase().includes(q))
+    ).sort((a, b) => {
+      const fo = {Strong:0, Possible:1, Low:2};
+      const da = a.deadline_date || '9999', db = b.deadline_date || '9999';
+      return (a.status==='Closed') - (b.status==='Closed') || fo[a.fit_level] - fo[b.fit_level] || da.localeCompare(db);
+    });
+    $('list').innerHTML = list.length ? list.map(card).join('') : '<div class="empty">No entries match these filters.</div>';
+    $('count').textContent = `${list.length} of ${rows.length} shown`;
+  }
+  ['q','f-status','f-pk','f-fit','f-type','f-remote','f-paid','f-low'].forEach(id => $(id).addEventListener('input', render));
+  render();
+})();
+</script>
+</body>
+</html>
