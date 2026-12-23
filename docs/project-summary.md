@@ -25,4 +25,4 @@ Information about AI safety programmes is scattered across many sites. It rarely
 
 ## Status
 
-Publicly accessible independent research prototype. The directory is maintained independently and does not claim partnerships, referrals, or placements. Review history is recorded in the [maintenance log](maintenance-log.md).
+Publicly accessible independent research prototype. The directory is maintained independently and does not claim partnerships, referrals, or placements. Review history is recorded in `docs/maintenance-log.md`.
