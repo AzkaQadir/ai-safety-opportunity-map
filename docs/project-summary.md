@@ -8,7 +8,7 @@ Information about AI safety programmes is scattered across many sites. It rarely
 
 ## Scope and numbers (last review: 23 Dec 2026)
 
-- **24 entries** verified against official sources.
+- **24 opportunities** reviewed, with key eligibility, location, funding and deadline claims checked against official sources wherever accessible. Unconfirmed details are explicitly flagged.
 - **11 open or rolling**, **13 closed** and tracked for their next round.
 - Pakistan eligibility: **13 Open**, **9 Unclear**, **1 Restricted**, **1 Not eligible** (see the directory for details).
 - Fit: **8 Strong**, **11 Possible**, **5 Low**.

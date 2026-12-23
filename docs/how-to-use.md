@@ -26,7 +26,7 @@ Each entry answers five questions: **What is it? Who can apply? Can someone base
 | Recent graduate | SPAR, PRISM, BlueDot Technical AI Safety or Governance, then ARENA, ERA, or Pivotal next round |
 | Early-career technical researcher | MATS, PRISM, SPAR, ARENA, LASR Labs |
 | Policy or social-science background | BlueDot Frontier AI Governance, GovAI Summer Fellowship, IAPS Policy Fellowship, SPAR governance projects |
-| Limited funding | Free online courses (BlueDot, CEA bootcamp); fully covered programmes (MATS, ARENA, ERA, Pivotal, GovAI, GCP); the Transformative AI Fund for self-directed plans |
+| Limited funding | Free online courses (BlueDot, CEA bootcamp); funded programmes or programmes covering major participation costs (MATS, ARENA, ERA, Pivotal, GovAI, GCP). Check accommodation, living costs and visa conditions individually; the Transformative AI Fund for self-directed plans |
 | Experienced professional changing careers | CEA career-pivot bootcamp, BlueDot courses, Astra |
 
 These are starting points, not guarantees of eligibility. Always read the official requirements.
@@ -35,7 +35,7 @@ These are starting points, not guarantees of eligibility. Always read the offici
 
 1. **This month:** take a free BlueDot course (AGI Strategy, then Technical or Governance).
 2. **Next 1–3 months:** join a remote research programme (SPAR or PRISM) or an Apart Sprint to produce a first piece of work.
-3. **Next round:** apply to fully funded in-person programmes that cover visas (MATS, ARENA, ERA, GovAI). Start visa preparation early.
+3. **Next round:** apply to funded in-person programmes that cover or sponsor visas (MATS, ARENA, ERA, GovAI). Check each one for accommodation and living costs. Start visa preparation early.
 4. **Optional:** start or join a university AI safety group through the Pathfinder Fellowship.
 
 ## Common eligibility traps
